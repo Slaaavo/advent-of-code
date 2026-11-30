@@ -1,4 +1,9 @@
 {
+  "type": "module",
+  "scripts": {
+    "day": "node 2026/run.ts",
+    "watch": "node --watch-path=2026 2026/run.ts"
+  },
   "devDependencies": {
     "@types/node": "^24.10.1"
   }
